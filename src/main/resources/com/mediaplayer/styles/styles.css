@@ -1,0 +1,171 @@
+/* Root background */
+#root {
+  -fx-background-color: #1a1a2e;
+  -fx-font-family: "Segoe UI", sans-serif;
+  -fx-border-color: #3a3a6e;
+  -fx-border-width: 1;
+  -fx-background-radius: 12;
+  -fx-border-radius: 12;
+}
+
+/* ── Title Bar ─── */
+#title-bar {
+  -fx-background-color: #121225;
+  -fx-padding: 0 0 0 10;
+  -fx-alignment: center-left;
+  -fx-pref-height: 32;
+  -fx-background-radius: 11 11 0 0;
+}
+
+#title-label {
+  -fx-text-fill: #aaaabb;
+  -fx-font-size: 11px;
+}
+
+.title-bar-btn {
+  -fx-background-color: transparent;
+  -fx-text-fill: #888899;
+  -fx-background-radius: 0;
+  -fx-border-radius: 0;
+  -fx-border-width: 0;
+  -fx-padding: 0 15 0 15;
+  -fx-min-height: 32;
+  -fx-min-width: 45;
+  -fx-font-size: 10px;
+  -fx-cursor: default;
+}
+
+.title-bar-btn:hover {
+  -fx-background-color: #2a2a4e;
+  -fx-text-fill: #ffffff;
+}
+
+#close-btn:hover {
+  -fx-background-color: #e81123;
+  -fx-text-fill: #ffffff;
+}
+
+/* Status and file name labels */
+#status-label {
+  -fx-text-fill: #8888aa;
+  -fx-font-size: 11px;
+}
+
+#file-name-label {
+  -fx-text-fill: #e0e0ff;
+  -fx-font-size: 13px;
+  -fx-font-style: italic;
+  -fx-font-weight: bold;
+}
+
+#time-label {
+  -fx-text-fill: #9999bb;
+  -fx-font-size: 11px;
+  -fx-font-family: "Consolas", monospace;
+  -fx-min-width: 90px;
+}
+
+#volume-icon {
+  -fx-text-fill: #9999bb;
+  -fx-font-size: 13px;
+}
+
+/* ── Buttons ─── */
+.button {
+  -fx-background-color: #16213e;
+  -fx-text-fill: #c8c8e8;
+  -fx-background-radius: 6;
+  -fx-border-color: #3a3a6e;
+  -fx-border-radius: 6;
+  -fx-border-width: 1;
+  -fx-padding: 6 16 6 16;
+  -fx-font-size: 12px;
+  -fx-cursor: hand;
+}
+
+.button:hover {
+  -fx-background-color: #0f3460;
+  -fx-border-color: #5555aa;
+  -fx-text-fill: #ffffff;
+}
+
+.button:pressed {
+  -fx-background-color: #533483;
+  -fx-border-color: #9966cc;
+}
+
+.button:disabled {
+  -fx-opacity: 0.35;
+  -fx-cursor: default;
+}
+
+#play-button {
+  -fx-background-color: #0f3460;
+  -fx-border-color: #5577cc;
+  -fx-text-fill: #aaccff;
+}
+
+#play-button:hover {
+  -fx-background-color: #1a4a80;
+  -fx-text-fill: #ffffff;
+}
+
+#open-button {
+  -fx-background-color: #1e1e3e;
+}
+
+#stop-button:hover {
+  -fx-background-color: #3e1a1a;
+  -fx-border-color: #aa4444;
+  -fx-text-fill: #ffaaaa;
+}
+
+/* ── Seek slider ─── */
+#seek-slider {
+  -fx-padding: 4 0 4 0;
+}
+
+#seek-slider .track {
+  -fx-background-color: #2a2a4e;
+  -fx-background-radius: 4;
+  -fx-pref-height: 5;
+}
+
+#seek-slider .thumb {
+  -fx-background-color: #7766dd;
+  -fx-background-radius: 50%;
+  -fx-pref-width: 14;
+  -fx-pref-height: 14;
+  -fx-effect: dropshadow(gaussian, rgba(119, 102, 221, 0.7), 6, 0.5, 0, 0);
+}
+
+#seek-slider .thumb:hover {
+  -fx-background-color: #9988ff;
+}
+
+#seek-slider:disabled .track {
+  -fx-background-color: #222244;
+}
+
+#seek-slider:disabled .thumb {
+  -fx-background-color: #444466;
+  -fx-effect: none;
+}
+
+/* ── Volume slider ─── */
+#volume-slider .track {
+  -fx-background-color: #2a2a4e;
+  -fx-background-radius: 4;
+  -fx-pref-height: 4;
+}
+
+#volume-slider .thumb {
+  -fx-background-color: #5566aa;
+  -fx-background-radius: 50%;
+  -fx-pref-width: 12;
+  -fx-pref-height: 12;
+}
+
+#volume-slider .thumb:hover {
+  -fx-background-color: #7788cc;
+}
